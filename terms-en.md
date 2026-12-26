@@ -1,24 +1,26 @@
 ---
-title: "Everything Critic Terms of Service"
+title: "Etch Terms of Service"
 ---
 
 [한국어](terms-ko)
 
-# Everything Critic Terms of Service
+# Etch Terms of Service
 
-Effective date: December 3, 2026
+Announced: December 26, 2026 · Effective: January 25, 2027
+
+Until the effective date, the [previous terms](https://github.com/kmskorea/everything-critic-legal/blob/03477c203612da163b5ababa1d7253d2028eaa9f/terms-en.md) apply. The supplementary provision at the end lists what changed and why.
 
 ## 1. Purpose
 
-These Terms set out the rights, duties and responsibilities between Minseo Kim (individual operator) ("we", "us", "the operator") and the people who use Everything Critic (called 오만평론 in Korean; "the Service"), and other things needed to run it.
+These Terms set out the rights, duties and responsibilities between Minseo Kim (individual operator) ("we", "us", "the operator") and the people who use Etch ("the Service"), and other things needed to run it.
 
 ## 2. Definitions
 
 1. "User" means a person who agrees to these Terms and uses the Service.
 2. "Record" means the photo, drawing, link thumbnail, name, score, comment, place and similar information a user saves in the Service.
-3. "Content" means records and everything else a user posts or leaves in the Service (a profile's nickname, bio and link; collection names; comments; crew names and chat; report text).
+3. "Content" means records and everything else a user posts or leaves in the Service (a profile's nickname, bio and link; collection names; comments; Group names and chat; report text).
 4. "Visibility" is the setting that decides who can see a record: **Only me, Friends, or Public.**
-5. "Crew" means a group in which users build collections together, rate each other's records and chat.
+5. "Group" means a space in which users share collections, rate each other's records, comment on the ratings and chat.
 
 ## 3. Effect and changes
 
@@ -29,13 +31,12 @@ These Terms set out the rights, duties and responsibilities between Minseo Kim (
 ## 4. Signing up and conditions of use
 
 1. You must be **at least 14 years old** to sign up. By signing up, you confirm that you are.
-2. You sign up and sign in with **email (a password, or a 6-digit code sent to your email)** or **Sign in with Apple.** You must agree to these Terms and the Privacy Policy to sign up.
+2. You sign up and sign in with **email (a password, or a 6-digit code sent to your email)** or with your **Apple, Google, or Kakao account.** Sign in with Apple is available on iPhone only. You must agree to these Terms and the Privacy Policy to sign up.
 3. Give accurate information. One person should use one account.
 4. We may refuse a sign-up, or block an account afterwards, if:
    - you are found to be under 14;
    - you sign up again after an account of yours was blocked for breaking these Terms; or
    - there is a significant risk that you will break the law or these Terms or harm someone else's rights.
-<!-- Delete this item 5 at the official launch -->
 5. The Service may be offered as a **test (beta) version, such as through TestFlight.** In a test version, features may change or contain errors, and data may be lost. Please keep a separate copy of anything important.
 
 ## 5. Your account
@@ -50,10 +51,11 @@ We provide:
 
 1. Recording things with photos, drawings, links and more, with a score (0.0–5.0) and a comment
 2. Collections to organize records, saved on your phone first and synced to our server
-3. Friends (by invite link, QR code, or 6-digit code), co-collect, comments, stars and a wishlist (Gems)
-4. Crews: creating a crew and posting, rating and chatting inside it
+3. Friends (by invite link, QR code, or 6-digit code), comments, shakas (reactions) and a wishlist (Gems)
+4. Groups: creating a Group, posting records to it, rating and commenting on its members' records, and chatting inside it
 5. Digging: browsing other users' public records
-6. Push notifications and other features that go with the above
+6. A mini-game (Whack-a-Mole) and its ranking
+7. Push notifications and other features that go with the above
 
 The app explains the details of each feature.
 
@@ -74,14 +76,15 @@ The app explains the details of each feature.
 You set visibility, and the Service shows your records as follows. For the exact information involved, see section 4 of the Privacy Policy.
 
 1. **Only me (default):** Only you see the record. New collections and new records start as "Only me."
-2. **Friends:** People you have made friends with see the record's photo, name, score, comment, when it was recorded, neighborhood name and collection name. Friends can leave comments and stars.
-3. **Public:** **Every signed-in user** of the Service, even if you are not friends, can see the record on your profile and in Digging, and can comment, star, or add it to their wishlist.
+2. **Friends:** People you have made friends with see the record's photo, name, score, comment, when it was recorded, neighborhood name and collection name. Friends can leave comments and shakas.
+3. **Public:** **Every signed-in user** of the Service, even if you are not friends, can see the record on your profile and in Digging, and can comment, send shakas, or add it to their wishlist.
 4. Changing a collection's visibility changes the records in it. You can change visibility at any time, and the new setting applies from then on.
-5. Records you post to a **crew** are seen by that crew's members, who can rate them and chat. Anyone who knows a crew's invite code can join even if you are not friends, so share the code only with people you trust.
-6. A photo you send to a friend through **co-collect** can be seen by that friend even if the record is "Only me."
-7. The latitude and longitude of a place, and a place description you typed, are not shown to other users. Only the neighborhood name is.
+5. Records you post to a **Group** are seen by that Group's members, who can all rate them, comment on their ratings, chat and save the posted photos to their own phones. This applies even if the record itself is "Only me." Anyone who knows a Group's invite code can join even if you are not friends, so share the code only with people you trust.
+6. The ratings and comments you leave on other members' records in a **Group** are seen by that Group's members, and the person who posted the record and members who rated it earlier may get a notification.
+7. The latitude and longitude of a place, and a place description you typed, are not shown to other users. Only the neighborhood name is. A price you type on a record is also shown only to you.
 8. Someone who has already seen a record may have kept it (for example, a screenshot). We cannot undo that. Think before you share.
-9. Do not spread or use other users' records, photos or chats outside the Service without their permission.
+9. The **mini-game ranking** shows your nickname and best score to every signed-in user of the Service, even if you are not friends.
+10. Do not spread or use other users' records, photos or chats outside the Service without their permission.
 
 ## 9. Prohibited conduct
 
@@ -95,7 +98,7 @@ You must not:
 6. post Content that infringes copyright, portrait rights or others' rights;
 7. promote illegal goods or services, gambling, fraud, phishing, or malware links;
 8. send spam or ads, repeat promotional comments, chats or links, or use the Service for commercial purposes without permission;
-9. create several accounts, or coordinate with others, to manipulate scores or stars;
+9. create several accounts, or coordinate with others, to manipulate record scores, shakas, or mini-game scores;
 10. get around the Service's security or access rules, try invite codes in bulk, put excessive load on the server, or scrape information by automated means;
 11. try to reach another user's account or information;
 12. use the report or block features to harass someone or to make false reports; or
@@ -104,10 +107,10 @@ You must not:
 ## 10. Reports, blocking and our actions
 
 1. You can **report** another user's record or the user from the **more menu** in the app (reasons: abusive or offensive, spam or ads, something else), and you can **block** them. A record you report disappears from your screen right away.
-2. **Blocking** hides each other's records, comments and crew records from each other. You can unblock under Settings → My account → Blocked users.
+2. **Blocking** hides each other's records, comments and Group records from each other. You can unblock under Settings → My account → Blocked users.
 3. When we receive a report, we will look at it within 3 days. If we judge that it breaks these Terms or the law, we may:
    - hide or delete records, comments or chat;
-   - take down a crew post;
+   - take down a Group post;
    - warn you;
    - restrict your use of the Service for a period; or
    - suspend or delete the account and end the agreement.
@@ -125,7 +128,7 @@ You must not:
 
 ## 12. Deleting your account and ending the agreement
 
-1. You can delete your account and end the agreement at any time in the app under **Settings → My account → Delete account.** Deletion erases your account and records, photos, collections, friendships, comments, and the records, ratings and chat you posted in crews, from our server and from your phone, and **cannot be undone.**
+1. You can delete your account and end the agreement at any time in the app under **Settings → My account → Delete account.** Deletion erases your account and records, photos, collections, friendships, comments, and the records, ratings and chat you posted in Groups, from our server and from your phone, and **cannot be undone.**
 2. If you cannot delete in the app, write to minseo081445@gmail.com to ask for deletion.
 3. We may suspend or delete an account that seriously or repeatedly breaks these Terms (section 10).
 4. How personal information is erased after deletion is set out in the Privacy Policy.
@@ -147,7 +150,7 @@ If you use the Service as an iOS app, the following also applies.
 
 ## 14. Disclaimers
 
-1. The Service is provided "as is," and we do not promise it will be uninterrupted or error-free. <!-- Delete the next sentence at the official launch -->This is especially true of test versions.
+1. The Service is provided "as is," and we do not promise it will be uninterrupted or error-free. This is especially true of test versions.
 2. We are not responsible for an interruption or data loss caused by something beyond our control, such as natural disasters, outages at our server, network, Apple or other providers, or problems with your device or internet. This does not apply to what we cause intentionally or through gross negligence.
 3. We do not guarantee that users' Content is accurate, lawful or reliable, and we do not step into or take responsibility for disputes between users or between a user and a third party. We do give you reports, blocking and the actions in section 10 to help keep the Service safe.
 4. Ratings and scores are users' personal opinions, not ours.
@@ -176,4 +179,12 @@ We handle your personal information as the Privacy Policy describes. The Privacy
 
 ## Supplementary provision
 
-These Terms take effect on December 3, 2026.
+These Terms take effect on January 25, 2027.
+
+We updated them to match the app's new name and features. What changed:
+
+- The Service's name changed from Everything Critic to Etch, and "crews" are now called "Groups."
+- You can now sign up with a Google or Kakao account.
+- We replaced stars with shakas and added the mini-game and its ranking. Manipulating these scores is not allowed.
+- We added that Group members can comment on ratings and save photos, and that prices are shown only to you.
+- We removed co-collect, which no longer exists.
